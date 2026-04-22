@@ -1,0 +1,12 @@
+{
+  "model": "resnet18",
+  "best_f1": 0.8655263157894737,
+  "params": {
+    "lr": 0.00041657857211828875,
+    "weight_decay": 3.286857397418633e-05,
+    "dropout_p": 0.45145080263321324,
+    "unfreeze_depth": 4,
+    "batch_size": 16
+  },
+  "n_trials": 40
+}
