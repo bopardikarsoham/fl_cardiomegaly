@@ -1,6 +1,6 @@
 # 🫀 Federated Learning for Cardiomegaly Detection (CheXpert)
 
-> **EECE 7205 — Machine Learning Systems | Northeastern University | Spring 2026**  
+> **EECE 7205 — Fundamentals of Computer Engineering | Northeastern University | Spring 2026**  
 > Team 4: Soham Bopardikar · Naman Jinesh · Tanush Samaiya
 
 ---
